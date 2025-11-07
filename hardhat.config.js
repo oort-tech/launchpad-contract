@@ -46,7 +46,7 @@ module.exports = {
     enabled: true
   },  
   etherscan: {
-    apiKey: process.env.ETHERSCAN_API_KEY || process.env.BSCSCAN_API_KEY || "GGMUEVBJRJDKUD5623STS1QRPB7ZPFFIGU",
+    apiKey: process.env.ETHERSCAN_API_KEY || process.env.BSCSCAN_API_KEY || "",
     customChains: [
       {
         network: "bsc",
